@@ -157,6 +157,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 
 | Commercial Software | Open-source Alternative |
 |---|---|
+| Lexware Office | [SoloOffice](https://solooffice.de/) |
 | QuickBooks / Xero | [Invoice Ninja](https://github.com/invoiceninja/invoiceninja), [Akaunting](https://akaunting.com/) |
 | YNAB / Mint | [Actual](https://actualbudget.com/), [Firefly III](https://github.com/firefly-iii/firefly-iii) |
 | Personal Capital | [Maybe](https://github.com/maybe-finance/maybe) |
