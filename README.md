@@ -110,7 +110,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 
 | Commercial Software | Open-source Alternative |
 |---|---|
-| Zapier | [n8n](https://github.com/n8n-io/n8n), [Activepieces](https://www.activepieces.com/) |
+| Zapier | [n8n](https://github.com/n8n-io/n8n), [Activepieces](https://www.activepieces.com/), [TulipFarm](https://github.com/TulipFarm/tulipfarm) |
 | Browse AI | [Crawlee](https://github.com/apify/crawlee) |
 | Typeform | [Formbricks](https://github.com/formbricks/formbricks) |
 
