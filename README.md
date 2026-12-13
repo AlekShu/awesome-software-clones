@@ -79,6 +79,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Dropbox | [Nextcloud](https://github.com/nextcloud/server), [ownCloud](https://owncloud.com/) |
 | Airtable | [NocoDB](https://github.com/nocodb/nocodb), [Baserow](https://baserow.io/) |
 | Trello | [Planka](https://github.com/plankanban/planka), [Focalboard](https://www.focalboard.com/) |
+| Toby | [Stackboard](https://github.com/swole/stackboard) |
 | Jira / Linear | [Plane](https://plane.so/), [Windshift](https://windshift.sh/) |
 | ChatGPT | [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) |
 
